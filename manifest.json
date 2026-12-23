@@ -84,9 +84,31 @@
    "players": "2x2",
    "path": "results/official/base/mild/2x2/index.html",
    "title": "Magical Athlete rankings: 2 players \u00d7 2 racers",
-   "races": "5,000,000",
-   "date": "2026-12-22",
-   "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "mild",
+   "players": "2x2",
+   "path": "results/official/second-wind/mild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Second Wind racers",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "mild",
+   "players": "2x2",
+   "path": "results/official/combined/mild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
   },
   {
    "rules": "official",
@@ -95,9 +117,9 @@
    "players": "3x2",
    "path": "results/official/base/mild/3x2/index.html",
    "title": "Magical Athlete rankings: 3 players \u00d7 2 racers",
-   "races": "5,000,000",
-   "date": "2026-12-22",
-   "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
   }
  ],
  "defaults": {
