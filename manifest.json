@@ -142,6 +142,39 @@
    "races": "4,000,000",
    "date": "2026-12-23",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "wild",
+   "players": "2x2",
+   "path": "results/official/base/wild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Wild Wilds",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "wild",
+   "players": "2x2",
+   "path": "results/official/second-wind/wild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Wild Wilds, Second Wind racers",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "2x2",
+   "path": "results/official/combined/wild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Wild Wilds, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
   }
  ],
  "defaults": {
