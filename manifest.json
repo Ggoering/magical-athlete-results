@@ -1,0 +1,110 @@
+{
+ "results": [
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "mild",
+   "players": "4",
+   "path": "results/official/combined/mild/4/index.html",
+   "title": "Magical Athlete rankings: 4 players, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-22",
+   "notes": "Cheatah's look-ahead strategy not included yet"
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "4",
+   "path": "results/official/combined/wild/4/index.html",
+   "title": "Magical Athlete rankings: 4 players, Wild Wilds, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-22",
+   "notes": "Cheatah's look-ahead strategy not included yet"
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "mild",
+   "players": "5",
+   "path": "results/official/combined/mild/5/index.html",
+   "title": "Magical Athlete rankings: 5 players, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-22",
+   "notes": "Cheatah's look-ahead strategy not included yet"
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "5",
+   "path": "results/official/combined/wild/5/index.html",
+   "title": "Magical Athlete rankings: 5 players, Wild Wilds, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-22",
+   "notes": "Cheatah's look-ahead strategy not included yet"
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "mild",
+   "players": "6",
+   "path": "results/official/combined/mild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-22",
+   "notes": "Cheatah's look-ahead strategy not included yet"
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "6",
+   "path": "results/official/combined/wild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, Wild Wilds, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-22",
+   "notes": "Cheatah's look-ahead strategy not included yet"
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "mild",
+   "players": "4",
+   "path": "results/official/base/mild/4/index.html",
+   "title": "Magical Athlete rankings: 4 players",
+   "races": "4,999,875",
+   "date": "2026-12-22",
+   "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "mild",
+   "players": "2x2",
+   "path": "results/official/base/mild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers",
+   "races": "5,000,000",
+   "date": "2026-12-22",
+   "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "mild",
+   "players": "3x2",
+   "path": "results/official/base/mild/3x2/index.html",
+   "title": "Magical Athlete rankings: 3 players \u00d7 2 racers",
+   "races": "5,000,000",
+   "date": "2026-12-22",
+   "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"
+  }
+ ],
+ "defaults": {
+  "rules": "official",
+  "pool": "combined",
+  "track": "mild",
+  "players": "4"
+ },
+ "updated": "2026-12-23"
+}

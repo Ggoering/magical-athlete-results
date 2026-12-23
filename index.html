@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Magical Athlete simulator results</title>
+<style>
+:root{--surface-1:#fff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666;--grid:#e6e6e6;--series-1:#257de0}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;
+ --text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#2c2c2c;--series-1:#338ced}}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--page);color:var(--text-primary)}
+header{max-width:1180px;margin:0 auto;padding:26px 20px 6px}
+h1{font-size:22px;margin:0 0 4px;font-weight:650;letter-spacing:-.01em}
+.lede{color:var(--text-secondary);margin:0 0 16px;max-width:760px}
+.nav{background:var(--surface-1);border-radius:10px;padding:12px 16px;box-shadow:0 1px 2px rgba(0,0,0,.06);
+ display:grid;grid-template-columns:auto 1fr;gap:8px 14px;align-items:center}
+.nav .lbl{font-size:12px;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.04em}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.row button{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--grid);
+ background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+.row button[aria-pressed=true]{background:var(--text-primary);color:var(--surface-1);border-color:var(--text-primary)}
+.row button:disabled{opacity:.35;cursor:default}
+.info{color:var(--text-secondary);font-size:12.5px;margin:10px 2px 0;min-height:18px}
+.info b{color:var(--text-primary);font-weight:600}
+main{max-width:100%}
+iframe{display:block;width:100%;border:0;height:900px;background:var(--page)}
+.empty{max-width:1180px;margin:30px auto;padding:0 20px;color:var(--text-secondary)}
+footer{max-width:1180px;margin:0 auto;padding:10px 20px 30px;color:var(--text-secondary);font-size:12px}
+</style></head>
+<body>
+<header>
+<h1>Magical Athlete simulator results</h1>
+<p class="lede">Millions of simulated races of the board game Magical Athlete, with racer rankings, head-to-head matchups and points matchups. Pick a rule set, racers, track and player count.</p>
+<nav class="nav" aria-label="Choose results" id="nav"></nav>
+<p class="info" id="info"></p>
+</header>
+<main><iframe id="frame" title="Results"></iframe><p class="empty" id="empty" hidden>No results for this combination yet.</p></main>
+<footer id="foot"></footer>
+<script>
+const MANIFEST = {"results": [{"rules": "official", "pool": "combined", "track": "mild", "players": "4", "path": "results/official/combined/mild/4/index.html", "title": "Magical Athlete rankings: 4 players, all 72 racers", "races": "4,000,000", "date": "2026-12-22", "notes": "Cheatah's look-ahead strategy not included yet"}, {"rules": "official", "pool": "combined", "track": "wild", "players": "4", "path": "results/official/combined/wild/4/index.html", "title": "Magical Athlete rankings: 4 players, Wild Wilds, all 72 racers", "races": "4,000,000", "date": "2026-12-22", "notes": "Cheatah's look-ahead strategy not included yet"}, {"rules": "official", "pool": "combined", "track": "mild", "players": "5", "path": "results/official/combined/mild/5/index.html", "title": "Magical Athlete rankings: 5 players, all 72 racers", "races": "4,000,000", "date": "2026-12-22", "notes": "Cheatah's look-ahead strategy not included yet"}, {"rules": "official", "pool": "combined", "track": "wild", "players": "5", "path": "results/official/combined/wild/5/index.html", "title": "Magical Athlete rankings: 5 players, Wild Wilds, all 72 racers", "races": "4,000,000", "date": "2026-12-22", "notes": "Cheatah's look-ahead strategy not included yet"}, {"rules": "official", "pool": "combined", "track": "mild", "players": "6", "path": "results/official/combined/mild/6/index.html", "title": "Magical Athlete rankings: 6 players, all 72 racers", "races": "4,000,000", "date": "2026-12-22", "notes": "Cheatah's look-ahead strategy not included yet"}, {"rules": "official", "pool": "combined", "track": "wild", "players": "6", "path": "results/official/combined/wild/6/index.html", "title": "Magical Athlete rankings: 6 players, Wild Wilds, all 72 racers", "races": "4,000,000", "date": "2026-12-22", "notes": "Cheatah's look-ahead strategy not included yet"}, {"rules": "official", "pool": "base", "track": "mild", "players": "4", "path": "results/official/base/mild/4/index.html", "title": "Magical Athlete rankings: 4 players", "races": "4,999,875", "date": "2026-12-22", "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"}, {"rules": "official", "pool": "base", "track": "mild", "players": "2x2", "path": "results/official/base/mild/2x2/index.html", "title": "Magical Athlete rankings: 2 players \u00d7 2 racers", "races": "5,000,000", "date": "2026-12-22", "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"}, {"rules": "official", "pool": "base", "track": "mild", "players": "3x2", "path": "results/official/base/mild/3x2/index.html", "title": "Magical Athlete rankings: 3 players \u00d7 2 racers", "races": "5,000,000", "date": "2026-12-22", "notes": "before the Second Wind engine update (small changes, mainly Sisyphus)"}], "defaults": {"rules": "official", "pool": "combined", "track": "mild", "players": "4"}, "updated": "2026-12-23"};
+const LEVELS = [
+  {key:'rules',   label:'Rules',   values:[['official','Official rules'],['house','House rules']]},
+  {key:'pool',    label:'Racers',  values:[['base','Base game'],['second-wind','Second Wind'],['combined','Combined']]},
+  {key:'track',   label:'Track',   values:[['mild','Mild Mile'],['wild','Wild Wilds']]},
+  {key:'players', label:'Players', values:[['2x2','2 × 2 racers'],['3x2','3 × 2 racers'],['3','3'],['4','4'],['5','5'],['6','6']]},
+];
+const results = MANIFEST.results;
+const sel = {};
+const matches = (upto, s) => results.filter(r => LEVELS.slice(0, upto).every(l => r[l.key] === s[l.key]));
+
+// Keep the current choice at each level if it still exists, else take the first one that does.
+function settle(from) {
+  for (let i = from; i < LEVELS.length; i++) {
+    const l = LEVELS[i], avail = new Set(matches(i, sel).map(r => r[l.key]));
+    if (!avail.has(sel[l.key])) sel[l.key] = l.values.map(v => v[0]).find(v => avail.has(v));
+  }
+}
+function draw() {
+  const nav = document.getElementById('nav');
+  nav.innerHTML = '';
+  LEVELS.forEach((l, i) => {
+    const avail = new Set(matches(i, sel).map(r => r[l.key]));
+    const lab = document.createElement('div'); lab.className = 'lbl'; lab.textContent = l.label;
+    const row = document.createElement('div'); row.className = 'row'; row.setAttribute('role', 'group');
+    row.setAttribute('aria-label', l.label);
+    for (const [v, name] of l.values) {
+      const b = document.createElement('button');
+      b.textContent = name;
+      b.disabled = !avail.has(v);
+      b.setAttribute('aria-pressed', sel[l.key] === v);
+      if (!avail.has(v)) b.title = 'No results yet';
+      b.onclick = () => { sel[l.key] = v; settle(i + 1); show(true); };
+      row.append(b);
+    }
+    nav.append(lab, row);
+  });
+}
+function show(push) {
+  draw();
+  const r = matches(LEVELS.length, sel)[0];
+  const frame = document.getElementById('frame'), empty = document.getElementById('empty');
+  const info = document.getElementById('info');
+  if (!r) { frame.hidden = true; empty.hidden = false; info.textContent = ''; return; }
+  frame.hidden = false; empty.hidden = true;
+  const hash = '#' + LEVELS.map(l => sel[l.key]).join('/');
+  if (push && location.hash !== hash) history.pushState(null, '', hash);
+  if (frame.dataset.src !== r.path) { frame.dataset.src = r.path; frame.src = r.path; }
+  info.innerHTML = `<b>${r.races}</b> races · run ${r.date}` + (r.notes ? ` · ${r.notes}` : '');
+  document.title = r.title + ' · Magical Athlete simulator results';
+}
+function fromHash() {
+  const parts = decodeURIComponent(location.hash.slice(1)).split('/');
+  LEVELS.forEach((l, i) => { if (parts[i]) sel[l.key] = parts[i]; });
+}
+// Size the frame to its page (shrink first so a shorter page can get smaller).
+const frame = document.getElementById('frame');
+function fit() {
+  try {
+    const d = frame.contentDocument; if (!d) return;
+    frame.style.height = '300px';
+    frame.style.height = d.documentElement.scrollHeight + 'px';
+  } catch (e) { /* different origin: keep the default height */ }
+}
+frame.addEventListener('load', () => {
+  fit();
+  try { frame.contentDocument.addEventListener('click', () => setTimeout(fit, 50)); } catch (e) {}
+});
+window.addEventListener('resize', fit);
+window.addEventListener('popstate', () => { fromHash(); settle(0); show(false); });
+
+const d = MANIFEST.defaults;
+LEVELS.forEach(l => sel[l.key] = d[l.key]);
+fromHash();
+settle(0);
+show(false);
+document.getElementById('foot').textContent = `Updated ${MANIFEST.updated}. ${results.length} result pages.`;
+</script>
+</body></html>
