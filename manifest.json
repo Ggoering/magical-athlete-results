@@ -120,6 +120,28 @@
    "races": "4,000,000",
    "date": "2026-12-23",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "mild",
+   "players": "3x2",
+   "path": "results/official/second-wind/mild/3x2/index.html",
+   "title": "Magical Athlete rankings: 3 players \u00d7 2 racers, Second Wind racers",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "mild",
+   "players": "3x2",
+   "path": "results/official/combined/mild/3x2/index.html",
+   "title": "Magical Athlete rankings: 3 players \u00d7 2 racers, all 72 racers",
+   "races": "4,000,000",
+   "date": "2026-12-23",
+   "notes": ""
   }
  ],
  "defaults": {
