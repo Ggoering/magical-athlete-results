@@ -362,6 +362,17 @@
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "wild",
+   "players": "5",
+   "path": "results/official/second-wind/wild/5/index.html",
+   "title": "Magical Athlete rankings: 5 players, Wild Wilds, Second Wind racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
   }
  ],
  "defaults": {
