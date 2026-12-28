@@ -219,6 +219,28 @@
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "mild",
+   "players": "5",
+   "path": "results/official/base/mild/5/index.html",
+   "title": "Magical Athlete rankings: 5 players",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "mild",
+   "players": "6",
+   "path": "results/official/base/mild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
   }
  ],
  "defaults": {
