@@ -428,6 +428,28 @@
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "twisty",
+   "players": "3",
+   "path": "results/official/combined/twisty/3/index.html",
+   "title": "Magical Athlete rankings: 3 players, Twisty Twirl, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "twisty",
+   "players": "2x2",
+   "path": "results/official/combined/twisty/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Twisty Twirl, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
   }
  ],
  "defaults": {
