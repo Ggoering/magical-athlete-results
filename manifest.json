@@ -2,17 +2,6 @@
  "results": [
   {
    "rules": "official",
-   "pool": "combined",
-   "track": "wild",
-   "players": "6",
-   "path": "results/official/combined/wild/6/index.html",
-   "title": "Magical Athlete rankings: 6 players, Wild Wilds, all 72 racers",
-   "races": "4,000,000",
-   "date": "2026-12-22",
-   "notes": "Cheatah's look-ahead strategy not included yet"
-  },
-  {
-   "rules": "official",
    "pool": "base",
    "track": "mild",
    "players": "2x2",
@@ -293,6 +282,28 @@
    "players": "5",
    "path": "results/official/combined/wild/5/index.html",
    "title": "Magical Athlete rankings: 5 players, Wild Wilds, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "6",
+   "path": "results/official/combined/wild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, Wild Wilds, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "3",
+   "path": "results/official/combined/wild/3/index.html",
+   "title": "Magical Athlete rankings: 3 players, Wild Wilds, all 72 racers",
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
