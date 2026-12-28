@@ -42,8 +42,10 @@ const LEVELS = [
   {key:'track',   label:'Track',   values:[['mild','Mild Mile'],['wild','Wild Wilds'],['twisty','Twisty Twirl'],['whirly','Whirly World']]},
   {key:'players', label:'Players', values:[['2x2','2 × 2 racers'],['3x2','3 × 2 racers'],['3','3'],['4','4'],['5','5'],['6','6']]},
 ];
+// Payout isn't a separate result: every page recalculates points for it from its stored win/2nd/chip rates.
+const PAYOUTS = [['3-1','Race 1 · 3/1'],['4-2','Races 2–3 · 4/2'],['5-3','Race 4 · 5/3']];
 const results = MANIFEST.results;
-const sel = {};
+const sel = {pay: '4-2'};
 const matches = (upto, s) => results.filter(r => LEVELS.slice(0, upto).every(l => r[l.key] === s[l.key]));
 
 // Keep the current choice at each level if it still exists, else take the first one that does.
@@ -72,6 +74,18 @@ function draw() {
     }
     nav.append(lab, row);
   });
+  const lab = document.createElement('div'); lab.className = 'lbl'; lab.textContent = 'Payout';
+  const row = document.createElement('div'); row.className = 'row'; row.setAttribute('role', 'group');
+  row.setAttribute('aria-label', 'Payout');
+  for (const [v, name] of PAYOUTS) {
+    const b = document.createElement('button');
+    b.textContent = name;
+    b.setAttribute('aria-pressed', sel.pay === v);
+    b.title = 'Points recalculated for this race of the game (no new races needed)';
+    b.onclick = () => { sel.pay = v; show(true); };
+    row.append(b);
+  }
+  nav.append(lab, row);
 }
 function show(push) {
   draw();
@@ -80,15 +94,22 @@ function show(push) {
   const info = document.getElementById('info');
   if (!r) { frame.hidden = true; empty.hidden = false; info.textContent = ''; return; }
   frame.hidden = false; empty.hidden = true;
-  const hash = '#' + LEVELS.map(l => sel[l.key]).join('/');
+  const hash = '#' + LEVELS.map(l => sel[l.key]).join('/') + '/' + sel.pay;
   if (push && location.hash !== hash) history.pushState(null, '', hash);
-  if (frame.dataset.src !== r.path) { frame.dataset.src = r.path; frame.src = r.path; }
+  const src = r.path + '#pay=' + sel.pay;
+  if (frame.dataset.src !== src) {
+    if (frame.dataset.path === r.path) { try { frame.contentWindow.location.hash = 'pay=' + sel.pay; } catch (e) { frame.src = src; } }
+    else frame.src = src;
+    frame.dataset.src = src;
+    frame.dataset.path = r.path;
+  }
   info.innerHTML = `<b>${r.races}</b> races · run ${r.date}` + (r.notes ? ` · ${r.notes}` : '');
   document.title = r.title + ' · Magical Athlete simulator results';
 }
 function fromHash() {
   const parts = decodeURIComponent(location.hash.slice(1)).split('/');
   LEVELS.forEach((l, i) => { if (parts[i]) sel[l.key] = parts[i]; });
+  if (parts[LEVELS.length] && PAYOUTS.some(p => p[0] === parts[LEVELS.length])) sel.pay = parts[LEVELS.length];
 }
 // Size the frame to its page (shrink first so a shorter page can get smaller).
 const frame = document.getElementById('frame');
