@@ -274,6 +274,28 @@
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "mild",
+   "players": "6",
+   "path": "results/official/second-wind/mild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, Second Wind racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "mild",
+   "players": "3",
+   "path": "results/official/second-wind/mild/3/index.html",
+   "title": "Magical Athlete rankings: 3 players, Second Wind racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
   }
  ],
  "defaults": {
