@@ -659,6 +659,39 @@
    "races": "3,000,000",
    "date": "2026-12-28",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "whirly",
+   "players": "4",
+   "path": "results/official/base/whirly/4/index.html",
+   "title": "Magical Athlete rankings: 4 players, Whirly World",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "whirly",
+   "players": "5",
+   "path": "results/official/base/whirly/5/index.html",
+   "title": "Magical Athlete rankings: 5 players, Whirly World",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "whirly",
+   "players": "6",
+   "path": "results/official/base/whirly/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, Whirly World",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": ""
   }
  ],
  "defaults": {
