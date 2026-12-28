@@ -307,6 +307,28 @@
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "wild",
+   "players": "4",
+   "path": "results/official/base/wild/4/index.html",
+   "title": "Magical Athlete rankings: 4 players, Wild Wilds",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "base",
+   "track": "wild",
+   "players": "5",
+   "path": "results/official/base/wild/5/index.html",
+   "title": "Magical Athlete rankings: 5 players, Wild Wilds",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
   }
  ],
  "defaults": {
