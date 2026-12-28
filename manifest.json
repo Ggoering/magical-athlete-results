@@ -373,6 +373,39 @@
    "races": "3,000,000",
    "date": "2026-12-27",
    "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "wild",
+   "players": "6",
+   "path": "results/official/second-wind/wild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, Wild Wilds, Second Wind racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "second-wind",
+   "track": "wild",
+   "players": "3",
+   "path": "results/official/second-wind/wild/3/index.html",
+   "title": "Magical Athlete rankings: 3 players, Wild Wilds, Second Wind racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "twisty",
+   "players": "4",
+   "path": "results/official/combined/twisty/4/index.html",
+   "title": "Magical Athlete rankings: 4 players, Twisty Twirl, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-27",
+   "notes": ""
   }
  ],
  "defaults": {
