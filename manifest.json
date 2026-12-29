@@ -90,17 +90,6 @@
   },
   {
    "rules": "official",
-   "pool": "combined",
-   "track": "wild",
-   "players": "2x2",
-   "path": "results/official/combined/wild/2x2/index.html",
-   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Wild Wilds, all 72 racers",
-   "races": "4,000,000",
-   "date": "2026-12-23",
-   "notes": ""
-  },
-  {
-   "rules": "official",
    "pool": "base",
    "track": "wild",
    "players": "3x2",
@@ -117,17 +106,6 @@
    "players": "3x2",
    "path": "results/official/second-wind/wild/3x2/index.html",
    "title": "Magical Athlete rankings: 3 players \u00d7 2 racers, Wild Wilds, Second Wind racers",
-   "races": "4,000,000",
-   "date": "2026-12-23",
-   "notes": ""
-  },
-  {
-   "rules": "official",
-   "pool": "combined",
-   "track": "wild",
-   "players": "3x2",
-   "path": "results/official/combined/wild/3x2/index.html",
-   "title": "Magical Athlete rankings: 3 players \u00d7 2 racers, Wild Wilds, all 72 racers",
    "races": "4,000,000",
    "date": "2026-12-23",
    "notes": ""
@@ -1052,6 +1030,28 @@
    "players": "3",
    "path": "results/official/combined/wild/3/index.html",
    "title": "Magical Athlete rankings: 3 players, Wild Wilds, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "2x2",
+   "path": "results/official/combined/wild/2x2/index.html",
+   "title": "Magical Athlete rankings: 2 players \u00d7 2 racers, Wild Wilds, all 72 racers",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": ""
+  },
+  {
+   "rules": "official",
+   "pool": "combined",
+   "track": "wild",
+   "players": "3x2",
+   "path": "results/official/combined/wild/3x2/index.html",
+   "title": "Magical Athlete rankings: 3 players \u00d7 2 racers, Wild Wilds, all 72 racers",
    "races": "3,000,000",
    "date": "2026-12-28",
    "notes": ""
