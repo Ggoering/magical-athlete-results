@@ -835,6 +835,28 @@
    "races": "3,000,000",
    "date": "2026-12-28",
    "notes": "Scoocher only on chosen powers; Sisyphus starts with 3 chips; Lovable Loser scores at the end of its turn; Romantic only for other pairs; Streaker needs 2+ passes"
+  },
+  {
+   "rules": "house",
+   "pool": "combined",
+   "track": "mild",
+   "players": "4",
+   "path": "results/house/combined/mild/4/index.html",
+   "title": "Magical Athlete rankings: 4 players, all 72 racers (house rules: Romantic only for other pairs; Scoocher only on chosen powers; Sisyphus starts with 3; Lovable Loser scores when it ends its turn alone in last; Streaker scores for passing 2+ racers)",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": "Scoocher only on chosen powers; Sisyphus starts with 3 chips; Lovable Loser scores at the end of its turn; Romantic only for other pairs; Streaker needs 2+ passes"
+  },
+  {
+   "rules": "house",
+   "pool": "combined",
+   "track": "mild",
+   "players": "6",
+   "path": "results/house/combined/mild/6/index.html",
+   "title": "Magical Athlete rankings: 6 players, all 72 racers (house rules: Romantic only for other pairs; Scoocher only on chosen powers; Sisyphus starts with 3; Lovable Loser scores when it ends its turn alone in last; Streaker scores for passing 2+ racers)",
+   "races": "3,000,000",
+   "date": "2026-12-28",
+   "notes": "Scoocher only on chosen powers; Sisyphus starts with 3 chips; Lovable Loser scores at the end of its turn; Romantic only for other pairs; Streaker needs 2+ passes"
   }
  ],
  "defaults": {
